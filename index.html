@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Ready School</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#020a23;
+  color:white;
+  text-align:center;
+}
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+}
+
+.nav-links{
+  display:flex;
+  gap:30px;
+  list-style:none;
+  color:#bbb;
+}
+
+/* BUTTONS */
+button{
+  padding:10px 20px;
+  border-radius:6px;
+  border:none;
+  cursor:pointer;
+}
+
+.btn-outline{
+  background:transparent;
+  border:1px solid #6c63ff;
+  color:white;
+}
+
+.btn-primary{
+  background:#6c63ff;
+  color:white;
+  margin-top:20px;
+}
+
+/* HERO */
+.hero{
+  padding:60px 20px;
+}
+
+.badge{
+  background:#0b1a3a;
+  padding:8px 16px;
+  border-radius:20px;
+  display:inline-block;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  color:#aaa;
+  max-width:600px;
+  margin:auto;
+}
+
+/* GRID */
+.solutions{
+  display:grid;
+  grid-template-columns:repeat(3,260px);
+  justify-content:center;
+  gap:25px;
+  margin-top:40px;
+}
+
+.card{
+  background:#0b1a3a;
+  padding:25px;
+  border-radius:12px;
+}
+
+.card span{
+  color:#aaa;
+  font-size:14px;
+}
+
+/* CENTRAL IMAGE CARD */
+.image-card img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* CTA */
+.cta{
+  margin-top:60px;
+  padding:60px;
+  background:linear-gradient(90deg,#6c63ff,#9b5cff);
+}
+
+footer{
+  padding:20px;
+  color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+  <div><b>AI Ready School</b></div>
+
+  <ul class="nav-links">
+    <li>Platform</li>
+    <li>Solutions</li>
+    <li>Pricing</li>
+    <li>Resources</li>
+  </ul>
+
+  <button class="btn-outline" onclick="alert('Booking demo...')">
+    Book Demo
+  </button>
+
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="badge">Helping Your Schools & Organizations</div>
+
+  <h1>
+    Bring Responsible AI to Your<br>
+    School — Safely & Effectively
+  </h1>
+
+  <p>
+    AI-Ready School helps administrators implement AI responsibly
+    across classrooms and campuses.
+  </p>
+
+  <button class="btn-primary"
+    onclick="alert('Demo requested!')">
+    Book Demo
+  </button>
+
+  <h3 style="margin-top:50px;color:#bbb;">
+    One Platform, Five Powerful AI Solutions
+  </h3>
+
+</section>
+
+<!-- SOLUTIONS GRID -->
+<section class="solutions">
+
+  <div class="card">
+    Copilot<br><span>Student AI companion</span>
+  </div>
+
+  <div class="card">
+    Insights<br><span>Analytics for leaders</span>
+  </div>
+
+  <div class="card">
+    Zen<br><span>Academic workflow tools</span>
+  </div>
+
+  <div class="card">
+    R&D<br><span>Innovation hub</span>
+  </div>
+
+  <div class="card">
+    Matrix<br><span>Secure infrastructure</span>
+  </div>
+
+  <!-- IMPORTANT CENTRAL IMAGE -->
+  <div class="card image-card">
+    <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800"
+         alt="AI Robot">
+  </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta">
+
+  <h2>Start Your School's AI Journey Today</h2>
+  <p>See how AI Ready School can transform learning</p>
+
+  <button onclick="alert('We will contact you!')">
+    Request a Demo
+  </button>
+
+</section>
+
+<footer>
+  © 2026 AI Ready School. All rights reserved.
+</footer>
+
+</body>
+</html>
